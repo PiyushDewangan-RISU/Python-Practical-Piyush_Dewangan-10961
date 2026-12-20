@@ -1,0 +1,18 @@
+========================================
+        SERVER LOG REPORT
+========================================
+Total lines      : 30
+Total words      : 181
+Total characters : 1495
+
+Severity counts:
+  INFO    : 13
+  WARNING : 10
+  ERROR   : 7
+
+Top 5 most frequent words:
+  1. request      8
+  2. timeout      5
+  3. occurred     5
+  4. disk         4
+  5. usage        4
